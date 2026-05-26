@@ -1,0 +1,6 @@
+{
+  "name": "Govi Saviya",
+  "description": "Sri Lankan smart farming assistant offering localized weather, crop advice, market wholesale prices, pests lookup, and dual-language (Sinhala & English) support.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

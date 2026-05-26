@@ -1,0 +1,36 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <!-- Glowing sun in center top background -->
+    <path
+        android:fillColor="#E5F5EC"
+        android:pathData="M54,26c4.42,0,8,-3.58,8,-8s-3.58,-8,-8,-8s-8,3.58,-8,8S49.58,26,54,26z" />
+    
+    <!-- Sprout Plant Body -->
+    <!-- The Stem -->
+    <path
+        android:fillColor="#4C8C5A"
+        android:pathData="M52,40h4v36h-4z" />
+    
+    <!-- Top Leaf -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M54,30c0,0 6,8 6,14c0,3.31 -2.69,6 -6,6s-6,-2.69,-6,-6C48,38,54,30,54,30z" />
+        
+    <!-- Left Leaf -->
+    <path
+        android:fillColor="#FAFDFB"
+        android:pathData="M52,52c0,0 -12,2 -16,10c-1.33,2.67 0,6 4,6c4.42,0,12,-10,12,-10z" />
+        
+    <!-- Right Leaf -->
+    <path
+        android:fillColor="#E5F5EC"
+        android:pathData="M56,58c0,0 12,2 16,10c1.33,2.67 0,6 -4,6c-4.42,0 -12,-10 -12,-10z" />
+
+    <!-- Local Farmer Hat (Conical/Nola) shape on the background -->
+    <path
+        android:fillColor="#2E7D32"
+        android:pathData="M34,80l20,-12l20,12c0,0 -8,-3 -20,-3S34,80,34,80z" />
+</vector>
